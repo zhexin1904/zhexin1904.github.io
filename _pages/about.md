@@ -8,6 +8,7 @@ redirect_from:
   - /about/
   - /about.html
   - /Research/
+  - /publications/
 ---
 
 I am a first-year PhD student at Northeastern University, advised by Professor [David M. Rosen](https://david-m-rosen.github.io/).  I study optimization for robotics.

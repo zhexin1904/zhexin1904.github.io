@@ -1,8 +1,8 @@
 {% include base_path %}
 
-{% if page.author and site.data.authors[page.author] %}
-  {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
-{% endif %}
+{% comment %} Sidebar profile. All values come from `author:` in _config.yml;
+   any link left empty there is hidden. {% endcomment %}
+{% assign author = site.author %}
 
 <div itemscope itemtype="http://schema.org/Person">
 
