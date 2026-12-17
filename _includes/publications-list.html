@@ -1,13 +1,14 @@
 {% comment %}
   Publication list, newest first (by `date`). Papers with `selected: true`
-  are shown as highlighted blocks; the "Selected" button moves them to the top.
+  are shown as highlighted blocks at the top; the "Selected" button (on by
+  default) toggles between that and plain date order.
 {% endcomment %}
 {% assign pubs = site.publications | sort: "date" | reverse %}
 <div class="pub-section">
   <div class="pub-toggle">
-    <button type="button" aria-pressed="false"><i class="fa fa-star"></i> Selected</button>
+    <button type="button" aria-pressed="true"><i class="fa fa-star"></i> Selected</button>
   </div>
-  <div class="pub-list">
+  <div class="pub-list pub-list--selected-first">
     {% for pub in pubs %}{% include publication-single.html %}{% endfor %}
   </div>
 </div>

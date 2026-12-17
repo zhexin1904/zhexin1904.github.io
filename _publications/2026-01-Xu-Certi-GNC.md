@@ -12,5 +12,4 @@ code: "Code coming soon"
 video: ""
 website: ""
 award: ""
-intro: "Robust M-estimation through adaptive reweighting, where each weighted least-squares subproblem is solved with certifiable factor-graph optimization."
 ---

@@ -27,7 +27,7 @@ authors: "Zhexin Xu, Co Author, David M. Rosen"   # "Zhexin Xu" is bolded automa
 venue: "ICRA"
 year: 2026
 date: 2026-01-01        # used only for ordering
-selected: true          # true = highlighted block; the "Selected" button moves it to the top
+selected: true          # true = highlighted block, shown first by default
 image: "my-figure.png"  # in images/publications/, or "" for none
 paper: ""               # link to the published PDF
 arxiv: ""               # arXiv link
@@ -35,7 +35,6 @@ code: ""                # GitHub URL, or text like "Code coming soon"
 video: ""
 website: ""
 award: ""               # e.g. "Best Paper Award"
-intro: "One or two sentences about the paper."
 ---
 ```
 

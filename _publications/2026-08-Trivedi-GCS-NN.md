@@ -12,5 +12,4 @@ code: ""
 video: ""
 website: ""
 award: ""
-intro: "A graph attention network proposes candidate paths for Graphs of Convex Sets planning, speeding it up by up to two orders of magnitude."
 ---

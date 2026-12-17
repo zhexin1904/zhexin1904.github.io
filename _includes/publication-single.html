@@ -11,7 +11,6 @@
     <p class="pub__title">{{ pub.title }}{% if pub.selected %}<span class="pub__badge">Selected</span>{% endif %}</p>
     <p class="pub__authors">{{ authors }}</p>
     <p class="pub__venue">{{ pub.venue }}, {{ pub.year }}{% if pub.award and pub.award != "" %} <span class="pub__award">{{ pub.award }}</span>{% endif %}</p>
-    {% if pub.intro and pub.intro != "" %}<p class="pub__intro">{{ pub.intro }}</p>{% endif %}
     <p class="pub__links">
       {% if pub.website != "" and pub.website %}<a href="{{ pub.website }}" target="_blank"><i class="fa fa-globe"></i> Website</a>{% endif %}
       {% if pub.paper != "" and pub.paper %}<a href="{{ pub.paper }}" target="_blank"><i class="fa fa-file"></i> Paper</a>{% endif %}

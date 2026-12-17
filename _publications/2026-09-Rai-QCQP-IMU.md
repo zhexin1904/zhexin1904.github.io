@@ -12,5 +12,4 @@ code: ""
 video: ""
 website: ""
 award: ""
-intro: "An IMU pre-integration factor written as a QCQP, using the Cayley map, so inertial measurements can be used in certifiable estimation with tight semidefinite relaxations."
 ---
