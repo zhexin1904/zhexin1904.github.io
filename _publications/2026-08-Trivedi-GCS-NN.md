@@ -10,6 +10,6 @@ paper: ""
 arxiv: "https://arxiv.org/pdf/2608.15440"
 code: ""
 video: ""
-website: ""
+website: "https://neural-gcs.github.io/"
 award: ""
 ---

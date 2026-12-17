@@ -24,7 +24,7 @@ News
 ------
 * **[Jun. 2026]** Spotlight talk on certifiable factor graphs at the ICRA 2026 workshop *Frontiers of Optimization for Robotics*. [[Video](https://www.youtube.com/watch?v=XcBYyU00YTg&list=PLIWbKldqDOvE&index=3)]
 
-* **[Jan. 2026]** One paper accepted to ICRA 2026.
+* **[Jan. 2026]** Our robust implementation of certifiable factor graph optimization, *Implementing Robust M-Estimators with Certifiable Factor Graph Optimization*, was accepted to ICRA 2026. [[Paper](https://arxiv.org/abs/2603.20932)]
 
 * **[Dec. 2025]** Starting my PhD at Northeastern University with Dave.
 

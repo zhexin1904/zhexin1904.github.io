@@ -8,7 +8,7 @@ selected: false
 image: "2025-Xu-Certi-GNC-1.gif"
 paper: ""
 arxiv: "https://arxiv.org/abs/2603.20932"
-code: "Code coming soon"
+code: "https://github.com/NEU-RAL/Certi-GNC"
 video: ""
 website: ""
 award: ""

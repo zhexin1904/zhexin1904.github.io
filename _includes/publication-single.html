@@ -12,7 +12,7 @@
     <p class="pub__authors">{{ authors }}</p>
     <p class="pub__venue">{{ pub.venue }}, {{ pub.year }}{% if pub.award and pub.award != "" %} <span class="pub__award">{{ pub.award }}</span>{% endif %}</p>
     <p class="pub__links">
-      {% if pub.website != "" and pub.website %}<a href="{{ pub.website }}" target="_blank"><i class="fa fa-globe"></i> Website</a>{% endif %}
+      {% if pub.website != "" and pub.website %}<a href="{{ pub.website }}" target="_blank"><i class="fa fa-globe"></i> Project Page</a>{% endif %}
       {% if pub.paper != "" and pub.paper %}<a href="{{ pub.paper }}" target="_blank"><i class="fa fa-file"></i> Paper</a>{% endif %}
       {% if pub.arxiv != "" and pub.arxiv %}<a href="{{ pub.arxiv }}" target="_blank"><i class="fa fa-file"></i> arXiv</a>{% endif %}
       {% if pub.code contains "://" %}<a href="{{ pub.code }}" target="_blank"><i class="fa fa-code"></i> Code</a>{% elsif pub.code != "" and pub.code %}<span class="pub__muted">{{ pub.code }}</span>{% endif %}
