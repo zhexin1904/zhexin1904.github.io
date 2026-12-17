@@ -13,7 +13,7 @@ Personal academic website (Jekyll, based on the academicpages / Minimal Mistakes
 | Name, avatar, sidebar links   | `_config.yml` (`author:` section)     |
 | Publications                  | one file per paper in `_publications/`|
 | Publication images            | `images/publications/`                |
-| Publication list look         | `_sass/_publications.scss`, `_includes/publication-single.html` |
+| Publication look / colors     | `_sass/_publications.scss`, `_includes/publication-single.html` |
 
 ## Adding a publication
 
@@ -27,7 +27,7 @@ authors: "Zhexin Xu, Co Author, David M. Rosen"   # "Zhexin Xu" is bolded automa
 venue: "ICRA"
 year: 2026
 date: 2026-01-01        # used only for ordering
-selected: true          # true = shown in the default "Selected" view and highlighted
+selected: true          # true = highlighted block; the "Selected" button moves it to the top
 image: "my-figure.png"  # in images/publications/, or "" for none
 paper: ""               # link to the published PDF
 arxiv: ""               # arXiv link
@@ -35,6 +35,7 @@ code: ""                # GitHub URL, or text like "Code coming soon"
 video: ""
 website: ""
 award: ""               # e.g. "Best Paper Award"
+intro: "One or two sentences about the paper."
 ---
 ```
 

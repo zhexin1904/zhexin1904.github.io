@@ -1,27 +1,24 @@
 {% comment %}
-  Publication list with a "Selected / All" toggle.
-  Papers come from _publications/, newest first (by `date`).
-  Mark a paper `selected: true` to show it by default and highlight it.
+  Publication list, newest first (by `date`). Papers with `selected: true`
+  are shown as highlighted blocks; the "Selected" button moves them to the top.
 {% endcomment %}
 {% assign pubs = site.publications | sort: "date" | reverse %}
-<div class="pub-toggle">
-  <button type="button" class="active" data-view="selected">Selected</button>
-  <button type="button" data-view="all">All ({{ pubs.size }})</button>
-</div>
-<div class="pub-list" data-view="selected">
-  {% for pub in pubs %}{% include publication-single.html %}{% endfor %}
+<div class="pub-section">
+  <div class="pub-toggle">
+    <button type="button" aria-pressed="false"><i class="fa fa-star"></i> Selected</button>
+  </div>
+  <div class="pub-list">
+    {% for pub in pubs %}{% include publication-single.html %}{% endfor %}
+  </div>
 </div>
 <script>
-  (function () {
-    var toggle = document.currentScript.previousElementSibling.previousElementSibling;
-    var list = toggle.nextElementSibling;
-    toggle.addEventListener("click", function (e) {
-      var view = e.target.getAttribute("data-view");
-      if (!view) return;
-      list.setAttribute("data-view", view);
-      toggle.querySelectorAll("button").forEach(function (b) {
-        b.classList.toggle("active", b === e.target);
-      });
+  document.querySelectorAll(".pub-section").forEach(function (section) {
+    var button = section.querySelector(".pub-toggle button");
+    var list = section.querySelector(".pub-list");
+    button.addEventListener("click", function () {
+      var on = button.getAttribute("aria-pressed") !== "true";
+      button.setAttribute("aria-pressed", on);
+      list.classList.toggle("pub-list--selected-first", on);
     });
-  })();
+  });
 </script>

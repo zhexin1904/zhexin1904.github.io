@@ -1,19 +1,17 @@
 {% comment %}
-  One publication entry. Expects `pub` (a document from _publications/).
-  Field meanings are documented in README.md.
+  One publication entry: image on the left, details on the right.
+  Expects `pub` (a document from _publications/). Fields are documented in README.md.
 {% endcomment %}
 {% assign authors = pub.authors | replace: 'Zhexin Xu', '<b>Zhexin Xu</b>' %}
 <div class="pub{% if pub.selected %} pub--selected{% endif %}">
-  {% if pub.image and pub.image != "" %}
   <div class="pub__image">
-    <img src="{{ site.baseurl }}/images/publications/{{ pub.image }}" alt="{{ pub.title }}">
+    {% if pub.image and pub.image != "" %}<img src="{{ site.baseurl }}/images/publications/{{ pub.image }}" alt="{{ pub.title }}">{% endif %}
   </div>
-  {% endif %}
   <div class="pub__body">
-    <h3 class="pub__title">{{ pub.title }}{% if pub.selected %}<span class="pub__badge">Selected</span>{% endif %}</h3>
+    <p class="pub__title">{{ pub.title }}{% if pub.selected %}<span class="pub__badge">Selected</span>{% endif %}</p>
     <p class="pub__authors">{{ authors }}</p>
-    <p class="pub__venue">{{ pub.venue }}, {{ pub.year }}</p>
-    {% if pub.award and pub.award != "" %}<p class="pub__award">{{ pub.award }}</p>{% endif %}
+    <p class="pub__venue">{{ pub.venue }}, {{ pub.year }}{% if pub.award and pub.award != "" %} <span class="pub__award">{{ pub.award }}</span>{% endif %}</p>
+    {% if pub.intro and pub.intro != "" %}<p class="pub__intro">{{ pub.intro }}</p>{% endif %}
     <p class="pub__links">
       {% if pub.website != "" and pub.website %}<a href="{{ pub.website }}" target="_blank"><i class="fa fa-globe"></i> Website</a>{% endif %}
       {% if pub.paper != "" and pub.paper %}<a href="{{ pub.paper }}" target="_blank"><i class="fa fa-file"></i> Paper</a>{% endif %}

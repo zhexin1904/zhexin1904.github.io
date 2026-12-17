@@ -12,4 +12,5 @@ code: "Code coming soon"
 video: ""
 website: ""
 award: ""
+intro: "Shows that certifiable estimation (Shor's relaxation and Burer–Monteiro factorization) keeps the factor-graph structure, so certifiably correct solvers can be built with standard factor-graph libraries."
 ---
