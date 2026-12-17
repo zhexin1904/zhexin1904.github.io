@@ -7,8 +7,8 @@ Personal academic website (Jekyll, based on the academicpages / Minimal Mistakes
 | What                          | File                                  |
 |-------------------------------|---------------------------------------|
 | Intro, news (home page)       | `_pages/about.md`                     |
-| Research page                 | `_pages/Research.md`                  |
-| CV page                       | `_pages/cv.md`                        |
+| Research outline (home page)  | `_pages/about.md`                     |
+| CV page (hidden for now)      | `_pages/cv.md`                        |
 | Top navigation links          | `_data/navigation.yml`                |
 | Name, avatar, sidebar links   | `_config.yml` (`author:` section)     |
 | Publications                  | one file per paper in `_publications/`|
@@ -35,6 +35,7 @@ code: ""                # GitHub URL, or text like "Code coming soon"
 video: ""
 website: ""
 award: ""               # e.g. "Best Paper Award"
+note: ""                # extra last line, markdown links allowed, e.g. "Merged into [GTSAM](https://gtsam.org/)"
 ---
 ```
 

@@ -7,11 +7,18 @@ author_profile: true
 redirect_from:
   - /about/
   - /about.html
+  - /Research/
 ---
 
 I am a first-year PhD student at Northeastern University, advised by Professor [David M. Rosen](https://david-m-rosen.github.io/).  I study optimization for robotics.
 
 I am passionate about developing scalable algorithms with theoretical performance guarantees for a broad range of robotics problems.
+
+Research
+------
+* Scalable Certifiable Estimation
+* Distributed Optimization
+* Constrained Riemannian Manifold Optimization
 
 News
 ------
@@ -19,7 +26,7 @@ News
 
 * **[Jan. 2026]** One paper accepted to ICRA 2026.
 
-* **[Dec. 2025]** Starting my PhD at Northeastern University with Prof. [David M. Rosen](https://david-m-rosen.github.io/).
+* **[Dec. 2025]** Starting my PhD at Northeastern University with Dave.
 
 * **[May. 2025]** Present our early result on Certifiable Factor graphs at ICRA 2025.
 

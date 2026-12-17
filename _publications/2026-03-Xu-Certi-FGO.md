@@ -12,4 +12,5 @@ code: "Code coming soon"
 video: ""
 website: ""
 award: ""
+note: "Merged into [GTSAM 4.3.0](https://gtsam.org/)"
 ---

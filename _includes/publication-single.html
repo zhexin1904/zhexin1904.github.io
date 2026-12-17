@@ -18,5 +18,6 @@
       {% if pub.code contains "://" %}<a href="{{ pub.code }}" target="_blank"><i class="fa fa-code"></i> Code</a>{% elsif pub.code != "" and pub.code %}<span class="pub__muted">{{ pub.code }}</span>{% endif %}
       {% if pub.video != "" and pub.video %}<a href="{{ pub.video }}" target="_blank"><i class="fa fa-film"></i> Video</a>{% endif %}
     </p>
+    {% if pub.note and pub.note != "" %}<p class="pub__note">{{ pub.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
   </div>
 </div>

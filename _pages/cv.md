@@ -3,6 +3,7 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+published: false   # hidden for now; see _data/navigation.yml
 redirect_from:
   - /resume
 ---
