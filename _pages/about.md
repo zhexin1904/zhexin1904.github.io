@@ -11,14 +11,12 @@ redirect_from:
   - /publications/
 ---
 
-I am a first-year PhD student at Northeastern University, advised by Professor [David M. Rosen](https://david-m-rosen.github.io/).  I study optimization for robotics.
-
-I am passionate about developing scalable algorithms with theoretical performance guarantees for a broad range of robotics problems.
+I am a second-year PhD student at Northeastern University, advised by Professor [David M. Rosen](https://david-m-rosen.github.io/). I study optimization for robotics. I am passionate about developing practical, scalable algorithms with performance guarantees.
 
 Research
 ------
-* Practical, scalable, certifiable state estimation
-* Scalable optimization algorithms for general robotics applications
+* Practical, scalable, and certifiable state estimation
+* Scalable optimization algorithms for a broad range of robotics applications
 
 News
 ------
