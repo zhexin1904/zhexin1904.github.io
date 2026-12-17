@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Zhexin Xu"
+hide_title: true   # keep the name in the browser tab, but not above the intro
 excerpt: ""
 author_profile: true
 redirect_from:
@@ -14,9 +15,11 @@ I am passionate about developing scalable algorithms with theoretical performanc
 
 News
 ------
+* **[Jun. 2026]** Spotlight talk on certifiable factor graphs at the ICRA 2026 workshop *Frontiers of Optimization for Robotics*. [[Video](https://www.youtube.com/watch?v=XcBYyU00YTg&list=PLIWbKldqDOvE&index=3)]
+
 * **[Jan. 2026]** One paper accepted to ICRA 2026.
 
-* **[Dec. 2025]** Finished my MS and starting a PhD at Northeastern University, and I’m lucky to continue being advised by Dave!
+* **[Dec. 2025]** Starting my PhD at Northeastern University with Prof. [David M. Rosen](https://david-m-rosen.github.io/).
 
 * **[May. 2025]** Present our early result on Certifiable Factor graphs at ICRA 2025.
 
