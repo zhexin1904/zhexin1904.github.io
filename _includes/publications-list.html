@@ -1,0 +1,27 @@
+{% comment %}
+  Publication list with a "Selected / All" toggle.
+  Papers come from _publications/, newest first (by `date`).
+  Mark a paper `selected: true` to show it by default and highlight it.
+{% endcomment %}
+{% assign pubs = site.publications | sort: "date" | reverse %}
+<div class="pub-toggle">
+  <button type="button" class="active" data-view="selected">Selected</button>
+  <button type="button" data-view="all">All ({{ pubs.size }})</button>
+</div>
+<div class="pub-list" data-view="selected">
+  {% for pub in pubs %}{% include publication-single.html %}{% endfor %}
+</div>
+<script>
+  (function () {
+    var toggle = document.currentScript.previousElementSibling.previousElementSibling;
+    var list = toggle.nextElementSibling;
+    toggle.addEventListener("click", function (e) {
+      var view = e.target.getAttribute("data-view");
+      if (!view) return;
+      list.setAttribute("data-view", view);
+      toggle.querySelectorAll("button").forEach(function (b) {
+        b.classList.toggle("active", b === e.target);
+      });
+    });
+  })();
+</script>

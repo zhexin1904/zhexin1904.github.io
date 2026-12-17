@@ -1,9 +1,9 @@
 ---
 permalink: /
-title: "Zhexin xu"
+title: "Zhexin Xu"
 excerpt: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
@@ -20,5 +20,6 @@ News
 
 * **[May. 2025]** Present our early result on Certifiable Factor graphs at ICRA 2025.
 
-  
-
+Publications
+------
+{% include publications-list.html %}

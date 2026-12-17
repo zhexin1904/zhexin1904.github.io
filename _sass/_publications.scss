@@ -1,0 +1,101 @@
+/* ==========================================================================
+   Publication list (_includes/publications-list.html)
+   ========================================================================== */
+
+$pub-accent: #c9822b;
+
+.pub-toggle {
+  margin: 0.5em 0 1.5em;
+
+  button {
+    font-size: $type-size-6;
+    padding: 0.3em 0.9em;
+    margin-right: 0.4em;
+    border: 1px solid $border-color;
+    border-radius: 4px;
+    background: #fff;
+    color: $text-color;
+    cursor: pointer;
+
+    &.active {
+      background: $text-color;
+      border-color: $text-color;
+      color: #fff;
+    }
+  }
+}
+
+.pub {
+  display: flex;
+  gap: 1.25em;
+  margin-bottom: 1.5em;
+  padding: 0.75em;
+  border-left: 3px solid transparent;
+  border-radius: 4px;
+
+  &--selected {
+    border-left-color: $pub-accent;
+    background: rgba($pub-accent, 0.06);
+  }
+
+  @include breakpoint(max-width $small) {
+    flex-direction: column;
+  }
+}
+
+.pub__image {
+  flex: 0 0 220px;
+
+  img {
+    width: 100%;
+    display: block;
+  }
+}
+
+.pub__body {
+  flex: 1;
+  font-size: $type-size-6;
+  line-height: 1.4;
+
+  p { margin: 0 0 0.2em; text-indent: 0; }
+}
+
+.pub__title {
+  margin: 0 0 0.3em;
+  font-size: $type-size-5;
+  line-height: 1.3;
+}
+
+.pub__badge {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0.05em 0.5em;
+  font-size: 0.7em;
+  font-weight: normal;
+  vertical-align: middle;
+  color: #fff;
+  background: $pub-accent;
+  border-radius: 3px;
+}
+
+.pub__authors,
+.pub__venue { color: #666; }
+
+.pub__venue { font-style: italic; }
+
+.pub__award {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.pub__body .pub__links {
+  margin-top: 0.5em;
+
+  a { margin-right: 1em; text-decoration: none; }
+  .pub__muted { margin-right: 1em; color: #999; }
+}
+
+/* "Selected" view hides everything not marked selected */
+.pub-list[data-view="selected"] .pub:not(.pub--selected) {
+  display: none;
+}
