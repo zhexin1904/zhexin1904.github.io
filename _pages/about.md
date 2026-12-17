@@ -15,7 +15,7 @@ I am a second-year PhD student at Northeastern University, advised by Professor 
 
 Research
 ------
-* Practical, scalable, and certifiable state estimation
+* Scalable certifiable state estimation
 * Scalable optimization algorithms for a broad range of robotics applications
 
 News
