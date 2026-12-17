@@ -44,7 +44,7 @@ title: "Paper title"
 authors: "Zhexin Xu, Co Author, David M. Rosen"   # "Zhexin Xu" is bolded automatically
 venue: "ICRA"
 year: 2026
-date: 2026-01-01        # used only for ordering
+date: 2026-01-01        # release date (e.g. arXiv); newest first
 selected: true          # true = highlighted block, shown first by default
 image: "my-figure.png"  # in images/publications/, or "" for none
 paper: ""               # link to the published PDF

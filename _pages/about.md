@@ -17,9 +17,8 @@ I am passionate about developing scalable algorithms with theoretical performanc
 
 Research
 ------
-* Scalable Certifiable Estimation
-* Distributed Optimization
-* Constrained Riemannian Manifold Optimization
+* Practical, scalable, certifiable state estimation
+* Scalable optimization algorithms for general robotics applications
 
 News
 ------
